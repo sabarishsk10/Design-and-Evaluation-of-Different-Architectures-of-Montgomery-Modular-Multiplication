@@ -1,5 +1,3 @@
-# Design-and-Evaluation-of-Different-Architectures-of-Montgomery-Modular-Multiplication
-
 # Design and Evaluation of Different Architectures of Montgomery Modular Multiplication
 
 VLSI Project | Dept. of Electronics and Communication Engineering
